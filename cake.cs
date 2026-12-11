@@ -1,5 +1,5 @@
 #!/usr/bin/env dotnet
-#:sdk Cake.Sdk@7.0.0
+#:sdk Cake.Sdk@7.1.0
 #:package Cake.BuildSystems.Module@9.0.0
 
 var target = Argument("target", "Publish");
